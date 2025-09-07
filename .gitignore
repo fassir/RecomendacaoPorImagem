@@ -1,0 +1,26 @@
+kaggle.json
+fashion-product-images-small.zip
+style.csv
+images/
+myntradataset/
+Fashion_data/
+
+# Arquivos temporários e de cache
+*.pyc
+__pycache__/
+*.ipynb_checkpoints
+*.log
+
+# Configurações de ambiente
+.env
+venv/
+.envrc
+
+# Arquivos de saída comuns
+*.csv
+*.xlsx
+
+# Diretórios de resultados ou checkpoints
+checkpoints/
+outputs/
+runs/
